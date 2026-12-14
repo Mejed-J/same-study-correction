@@ -1,0 +1,15 @@
+# data bundle (Zenodo, restricted access) and anything the scripts write into it
+data/
+results/
+figures/
+tex/
+
+# working copies used while checking the bundle
+.shipped/
+.shipped_runs/
+
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.DS_Store
